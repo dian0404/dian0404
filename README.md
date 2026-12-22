@@ -26,9 +26,9 @@ I’m Dian, a computer science student at **UBC Vancouver**. I’m interested in
   <td width="50%" valign="top">
     <a href="https://github.com/TahaSaiyed08/LOOP"><img src="assets/plate-loop.webp" width="100%" alt="Engraved market chart and coins" /></a>
     <h3><a href="https://github.com/TahaSaiyed08/LOOP">I. TFSA Gold</a></h3>
+    <p><strong>🏆 LOOP Hackathon 2026<br>1st in the Investly Track · 3rd Overall</strong></p>
     An AI assistant that helps new Canadian investors explore stocks and ETFs, record why they chose an investment, and practise with paper trades.
     <p><b>HTML · CSS · JavaScript · n8n</b></p>
-    <p><em>LOOP Hackathon 2026 · 3rd overall &amp; Investly Track Prize</em></p>
   </td>
   <td width="50%" valign="top">
     <a href="https://github.com/dian0404/AI-Image-Recognition"><img src="assets/plate-1.webp" width="100%" alt="Cat and dog portraits" /></a>
